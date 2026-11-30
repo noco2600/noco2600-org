@@ -181,6 +181,15 @@ main.container {
   }
 }
 
+// Byline next to the date, on the home feed and post pages.
+.post-author {
+  &::before {
+    content: '/';
+    margin: 0 0.4em;
+    color: rgba($color-primary, 0.6);
+  }
+}
+
 // ─── Post / Page ─────────────────────────────────────────────────────────────
 
 .post-header,

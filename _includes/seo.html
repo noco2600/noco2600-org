@@ -1,7 +1,7 @@
 {%- assign seo_title = title | default: site.title -%}
 {%- assign seo_desc = description | default: site.description -%}
 <meta name="description" content="{{ seo_desc | strip_html | strip }}">
-<meta name="author" content="{{ site.author.name }}">
+<meta name="author" content="{{ author | default: site.author.name | escape }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ seo_title }}">

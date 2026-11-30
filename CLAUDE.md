@@ -52,6 +52,7 @@ New posts go in `_posts/YYYY-MM-DD-slug.md`, usually copied from `_posts/_templa
 ---
 title: "Title"
 date: YYYY-MM-DD
+author: "Name or handle"  # optional byline
 category: announcement  # announcement | news | meeting | blog | spotlight
 ---
 ```

@@ -6,7 +6,7 @@
 #   1. Copy this file into _posts/ and name it YYYY-MM-DD-short-title.md
 #      e.g. _posts/2026-12-04-december-meeting.md
 #      The "short-title" part becomes the URL: /posts/december-meeting/
-#   2. Fill in the three fields below and replace the body.
+#   2. Fill in the fields below and replace the body.
 #   3. Commit to main. The site rebuilds and deploys automatically.
 #
 # These # comment lines can be deleted from your copy.
@@ -14,6 +14,7 @@
 
 title: "December Meeting: Title of the Talk"   # keep the quotes
 date: 2026-12-04                               # YYYY-MM-DD; posts sort by this
+author: "Your Name or Handle"                  # optional; delete this line for no byline
 category: announcement                         # announcement | news | meeting | blog | spotlight
 ---
 

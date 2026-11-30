@@ -1,6 +1,7 @@
 ---
 title: "November Monthly Meeting"
 date: 2026-11-06
+author: a.krontab
 category: meeting
 ---
 

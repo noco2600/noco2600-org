@@ -17,6 +17,7 @@ layout: default
           <time datetime="{{ post.date | date_to_xmlschema }}">
             {{ post.date | date: "%B %-d, %Y" }}
           </time>
+          {% if post.data.author %}<span class="post-author">by {{ post.data.author | escape }}</span>{% endif %}
         </p>
         {% assign excerpt = post.content | excerpt %}
         {% if excerpt != "" %}

@@ -10,11 +10,14 @@ Copy `_posts/_template.md` to a new file in `_posts/` named `YYYY-MM-DD-your-tit
 ---
 title: "Your Post Title"
 date: 2026-06-01
+author: "Your Name or Handle"
 category: announcement
 ---
 
 Your content here in Markdown.
 ```
+
+`author` is optional. If set, it shows as a byline next to the date; leave the line out for no byline.
 
 ### Categories
 

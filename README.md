@@ -40,7 +40,7 @@ The official public website and community blog for **NoCo 2600** (Northern Color
 
 ### 1. Adding a Post
 1. Copy `_posts/_template.md` to `_posts/YYYY-MM-DD-your-slug.md`.
-2. Fill in the front matter (`title`, `date`, `category`: `announcement`, `news`, `meeting`, `blog`, or `spotlight`).
+2. Fill in the front matter (`title`, `date`, optional `author`, `category`: `announcement`, `news`, `meeting`, `blog`, or `spotlight`).
 3. Commit and push to `main`:
    ```bash
    git add _posts/YYYY-MM-DD-your-slug.md
