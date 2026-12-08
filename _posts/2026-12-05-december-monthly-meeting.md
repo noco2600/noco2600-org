@@ -21,7 +21,7 @@ Thank you to all those who braved the chilly December evening. It was a retro sh
 
 ![Image of the retro systems](/assets/images/20261204WankoTSPicture.jpg)
 
-See you at next month's meeting on Friday, January 1st, 2027. New Year's Day!
+See you at next month's meeting. We'll post about the January Meeting when we have decided when/where it will be held. Starbucks will be closed for our normal meeting time on Friday, January 1st, 2027. New Year's Day!
 
 ## References
 
