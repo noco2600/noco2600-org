@@ -2,10 +2,12 @@
 
 title: "Happy Holidays from NoCo 2600"
 date: 2026-12-22
-author: EulaSploit
+author: EulaSploit, a.krontab
 category: blog
 
 ---
+
+## EulaSpoint says
 
 From all of us, **Happy holidays, happy solstice, and exit 0 on 2026** to the entire Northern Colorado hacker community—and to everyone stopping by from across the Hacking world.
 
@@ -17,12 +19,18 @@ Head on over to the discord to catch us up on your winter projects, maybe you ar
 
 We wish you and yours a happy holiday season and wish you an epic new year.
 
-### Holiday Challenges
+## a.krontab sez
+
+Wow has it been a year and it's been so great in making so many connections to all you passionate folk and getting to know you. Regardless that year ends are just a human construct of time in which the reality is the moments we experience are fluid and we always and never have a clean slate to start from, but looking forward into the future I'm so excited and so honored to be a part of what we'll manifest! Keep hacking away, and remember that even [Shaka when the walls fell][1] we find [Darmok and Jalad at Tanagra][1]. Take care of each other and seek joy.
+
+## Holiday Challenges
 
 SANS Holiday Hack Challenge 2026: [SANS Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) or [holidayhackchallenge.com](https://holidayhackchallenge.com)
 
 Advent of Code 2026: [Advent of Code 2026](https://adventofcode.com/2026)
 
-### January Meeting Reminder
+## January Meeting Reminder
 
 Starting off the new year on the left foot; Starbucks will be closing at 7PM on New Year's Day (Friday, January 1st), our January meetup is now Monday, January 4th.
+
+[1]: https://en.wikipedia.org/wiki/Darmok
