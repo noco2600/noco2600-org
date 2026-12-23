@@ -11,7 +11,7 @@ category: blog
 
 From all of us, **Happy holidays, happy solstice, and exit 0 on 2026** to the entire Northern Colorado hacker community—and to everyone stopping by from across the Hacking world.
 
-As the days get short and the nights get long it is the best time to curl up with a heat from a power supply and work on projects. Nothing like sinking into the couch with a blanket and a warm laptop while hacking away on some code. We hope these holidays give you a chance to be with family and friends and may tick off a few of those ever accumulating projects.
+As the days get short and the nights get long it is the best time to curl up with a heat from a power supply and work on projects. Nothing like sinking into the couch with a blanket and a warm laptop while hacking away on some code. We hope these holidays give you a chance to be with family and friends and maybe tick off a few of those ever accumulating projects.
 
 2026 was busy. We relaunched the noco2600.org site, opened up Cold Storage for the archive, cheered on Jay Kuri getting into print in *2600: The Hacker Quarterly*. We started looking ahead to **CacheCon** landing in Fort Collins in Spring 2027, and Wild West Hackin' Fest Mile High 2027 returns to downtown Denver (February 16–19, 2027 at the Sheraton Denver Downtown Hotel).
 
