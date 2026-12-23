@@ -7,7 +7,7 @@ category: blog
 
 ---
 
-## EulaSpoint says
+## EulaSploit says
 
 From all of us, **Happy holidays, happy solstice, and exit 0 on 2026** to the entire Northern Colorado hacker community—and to everyone stopping by from across the Hacking world.
 

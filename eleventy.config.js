@@ -14,6 +14,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ ".well-known": ".well-known" });
   eleventyConfig.addPassthroughCopy({ ".well-known/security.txt": "security.txt" });
   eleventyConfig.addPassthroughCopy("assets/images");
+  eleventyConfig.addPassthroughCopy("assets/effects");
 
   // Polling for file changes inside Docker (see docker-compose.yml).
   if (process.env.ELEVENTY_POLL) {

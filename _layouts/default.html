@@ -23,6 +23,10 @@
       {{ content }}
     </main>
     {% include "footer.html" %}
+    {% if site.effects %}
+    <script>window.SITE_EFFECTS = {{ site.effects | json }};</script>
+    <script src="/assets/effects/effects.js" defer></script>
+    {% endif %}
   {% endif %}
 </body>
 </html>

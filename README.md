@@ -50,6 +50,25 @@ The official public website and community blog for **NoCo 2600** (Northern Color
 4. GitHub Actions builds and publishes the update in ~1–2 minutes. *(For more details, see [`usage.md`](usage.md)).*
 
 
+### 2. Seasonal Effects
+Optional full-page animations that switch on by date. Each one is a pair of files in `assets/effects/` (`<name>.js` + `<name>.css`). The effects are loaded by `assets/effects/effects.js` only while active, and are skipped for visitors who have "reduce motion" turned on. They don't appear on Cold Storage pages.
+
+| Effect | Name | Active (visitor's local date) | Test URL |
+|---|---|---|---|
+| Snowfall | `snow` | Dec 1 – Dec 26 | `/?effect=snow` |
+| New Year fireworks | `newyear` | Dec 31 – Jan 1 | `/?effect=newyear` |
+
+**Turning effects on/off**: edit `effects` in `_data/site.js`. Set each effect's `enabled` to:
+* `"auto"` (default): on between `from` and `to` (`MM-DD`, inclusive; ranges like `12-31` → `01-01` wrap across the new year)
+* `true`: always on
+* `false`: always off
+
+**Testing outside the date range**: add a query string to any page URL, e.g. `http://localhost:4000/?effect=newyear` with Docker (or `http://localhost:8080/?effect=newyear` with `npm start`):
+* `?effect=<name>` shows that effect whatever the date or `enabled` setting
+* `?effect=none` shows the page with no effects
+
+**Adding an effect**: create `assets/effects/<name>.js` and `<name>.css`, then add `<name>: { enabled: "auto", from: "MM-DD", to: "MM-DD" }` to `effects` in `_data/site.js`.
+
 ## Repository Map
 
 | Path | Purpose |
@@ -59,7 +78,8 @@ The official public website and community blog for **NoCo 2600** (Northern Color
 | `_layouts/` | Page shells (`default`, `home`, `post`, `page`, `cold-*`) |
 | `_includes/` | Header, navigation bar, footer, SEO partials |
 | `_sass/` | SCSS stylesheets (cyberpunk main theme + retro cold-storage) |
-| `_data/site.js` | Site-wide metadata and social links |
+| `_data/site.js` | Site-wide metadata, social links, and seasonal effect toggles |
+| `assets/effects/` | Seasonal page effects (snow, New Year fireworks) |
 | `assets/images/` | Site imagery and Cold Storage media/badges |
 | `.well-known/` | Security disclosure file (`security.txt`) |
 | `robots.txt` | Crawler policy |

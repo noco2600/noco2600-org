@@ -8,5 +8,14 @@ export default {
   // TODO: replace with "https://noco2600.org"
   author: { name: "NoCo 2600" },
 
+  // Seasonal page effects (assets/effects/). For each effect, `enabled` is:
+  //   "auto" = on between `from` and `to` (MM-DD, inclusive, visitor's local date)
+  //   true   = always on        false = always off
+  // Test locally regardless of date: ?effect=snow, ?effect=newyear, ?effect=none
+  effects: {
+    snow:    { enabled: "auto", from: "12-01", to: "12-26" },
+    newyear: { enabled: "auto", from: "12-31", to: "01-01" },
+  },
+
   discord_url: "https://discord.com/invite/ApgRfP2DHe",
 };
