@@ -21,7 +21,7 @@ We wish you and yours a happy holiday season and wish you an epic new year.
 
 ## a.krontab sez
 
-Wow! Has it been a year and it's been so great in making so many connections to all you passionate folk and getting to know you. Regardless that year ends are just a human construct of time in which the reality is the moments we experience and are fluid. We always and never have a clean slate to start from. Looking forward into the future I'm so excited and so honored to be a part of what we'll manifest! Keep hacking away, and remember that even [Shaka when the walls fell][1] we find [Darmok and Jalad at Tanagra][1]. Take care of each other and seek joy.
+Wow! Has it been a year and it's been so great in making so many connections to all you passionate folk and getting to know you. Regardless that year ends are just a human construct of time in which the reality is the moments we experience are fluid. We always and never have a clean slate to start from. Looking forward into the future I'm so excited and so honored to be a part of what we'll manifest! Keep hacking away, and remember that even [Shaka when the walls fell][1] we find [Darmok and Jalad at Tanagra][1]. Take care of each other and seek joy.
 
 ## Holiday Challenges
 
