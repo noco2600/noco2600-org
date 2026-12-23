@@ -56,18 +56,23 @@ Optional full-page animations that switch on by date. Each one is a pair of file
 | Effect | Name | Active (visitor's local date) | Test URL |
 |---|---|---|---|
 | Snowfall | `snow` | Dec 1 – Dec 26 | `/?effect=snow` |
+| Christmas lights on divider lines | `lights` | Dec 1 – Dec 26 | `/?effect=lights` |
 | New Year fireworks | `newyear` | Dec 31 – Jan 1 | `/?effect=newyear` |
 
-**Turning effects on/off**: edit `effects` in `_data/site.js`. Set each effect's `enabled` to:
+**Visitor switch**: while any effect is running, an "Effects" on/off rocker switch appears in the top-right corner. Turning it off hides and pauses all effects; the choice is remembered in the visitor's browser (`localStorage`). With no active effects, the switch isn't shown.
+
+**Turning effects on/off site-wide**: edit `effects` in `_data/site.js`. Set each effect's `enabled` to:
 * `"auto"` (default): on between `from` and `to` (`MM-DD`, inclusive; ranges like `12-31` → `01-01` wrap across the new year)
 * `true`: always on
 * `false`: always off
 
 **Testing outside the date range**: add a query string to any page URL, e.g. `http://localhost:4000/?effect=newyear` with Docker (or `http://localhost:8080/?effect=newyear` with `npm start`):
-* `?effect=<name>` shows that effect whatever the date or `enabled` setting
+* `?effect=<name>` shows that effect whatever the date or `enabled` setting; combine several with commas, e.g. `?effect=snow,lights`
 * `?effect=none` shows the page with no effects
 
-**Adding an effect**: create `assets/effects/<name>.js` and `<name>.css`, then add `<name>: { enabled: "auto", from: "MM-DD", to: "MM-DD" }` to `effects` in `_data/site.js`.
+**Adding an effect**: create `assets/effects/<name>.js` and `<name>.css`, then add `<name>: { enabled: "auto", from: "MM-DD", to: "MM-DD" }` to `effects` in `_data/site.js`. So the visitor switch works with it, the script should:
+* give the elements it adds the class `site-effect` (they're hidden while effects are off)
+* animate with `window.siteEffects.loop(fn)` instead of `requestAnimationFrame` (the loop pauses while effects are off)
 
 ## Repository Map
 
@@ -79,7 +84,7 @@ Optional full-page animations that switch on by date. Each one is a pair of file
 | `_includes/` | Header, navigation bar, footer, SEO partials |
 | `_sass/` | SCSS stylesheets (cyberpunk main theme + retro cold-storage) |
 | `_data/site.js` | Site-wide metadata, social links, and seasonal effect toggles |
-| `assets/effects/` | Seasonal page effects (snow, New Year fireworks) |
+| `assets/effects/` | Seasonal page effects (snow, Christmas lights, New Year fireworks) |
 | `assets/images/` | Site imagery and Cold Storage media/badges |
 | `.well-known/` | Security disclosure file (`security.txt`) |
 | `robots.txt` | Crawler policy |

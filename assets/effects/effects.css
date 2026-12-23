@@ -1,0 +1,89 @@
+/* Effects on/off switch (assets/effects/effects.js) */
+
+/* While switched off, every effect's elements are hidden. */
+html.effects-off .site-effect {
+  display: none !important;
+}
+
+.fx-switch {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  z-index: 10000; /* above the effects themselves */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.fx-switch[hidden] {
+  display: none;
+}
+
+.fx-switch__label {
+  font-family: "Sora", "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #747989;
+}
+
+/* Housing: dark bezel around the rocker. The rocker itself is the button. */
+.fx-switch__rocker {
+  position: relative;
+  display: flex;
+  width: 46px;
+  height: 24px;
+  padding: 0;
+  border: 2px solid #2a2a2a;
+  border-radius: 5px;
+  outline-offset: 3px;
+  cursor: pointer;
+  overflow: hidden;
+  /* On: lit red, glowing, tipped toward the "I" side. */
+  background: linear-gradient(90deg, #b80d0d 0%, #ff2b2b 55%, #ff5a4a 100%);
+  box-shadow:
+    0 0 0 1px #000,
+    0 0 10px 2px rgba(255, 40, 40, 0.55),
+    inset 0 0 6px rgba(255, 200, 180, 0.45);
+  transform: perspective(80px) rotateY(-10deg);
+  transition: background 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.fx-switch__rocker:focus-visible {
+  outline: 2px solid #F0C324;
+}
+
+/* Off: unlit dark red, no glow, tipped toward the "O" side. */
+.fx-switch__rocker[aria-checked="false"] {
+  background: linear-gradient(90deg, #4a0c0c 0%, #2c0707 60%, #1d0505 100%);
+  box-shadow:
+    0 0 0 1px #000,
+    inset 0 2px 4px rgba(0, 0, 0, 0.6);
+  transform: perspective(80px) rotateY(10deg);
+}
+
+.fx-switch__mark {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Sora", "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(255, 235, 230, 0.9);
+}
+
+.fx-switch__mark--off {
+  color: rgba(255, 235, 230, 0.35);
+}
+
+.fx-switch__rocker[aria-checked="false"] .fx-switch__mark {
+  color: rgba(255, 255, 255, 0.18);
+}
+
+.fx-switch__rocker[aria-checked="false"] .fx-switch__mark--off {
+  color: rgba(255, 255, 255, 0.4);
+}

@@ -1,0 +1,55 @@
+/* Christmas lights along divider lines (assets/effects/lights.js) */
+.xmas-lights {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 9998; /* just under the snow */
+}
+
+.xmas-lights__strand {
+  position: absolute;
+  height: 0;
+}
+
+/* A bulb: dark socket on the line, glowing bulb hanging below it. */
+.xmas-lights__bulb {
+  position: absolute;
+  top: 0;
+  width: 7px;
+  height: 11px;
+  margin-left: -3.5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: currentColor;
+  box-shadow: 0 0 6px 1px currentColor;
+  transform-origin: 50% -3px;
+  transform: translateY(3px) rotate(8deg);
+  animation: xmas-twinkle 2s ease-in-out infinite alternate;
+}
+
+.xmas-lights__bulb:nth-child(even) {
+  transform: translateY(3px) rotate(-8deg);
+}
+
+.xmas-lights__bulb::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 1px;
+  width: 5px;
+  height: 4px;
+  border-radius: 1px;
+  background: #2a2a2a;
+}
+
+.xmas-lights__bulb--red   { color: #ff4040; }
+.xmas-lights__bulb--green { color: #2fd164; }
+.xmas-lights__bulb--gold  { color: #F0C324; }
+.xmas-lights__bulb--blue  { color: #7A82FF; }
+
+@keyframes xmas-twinkle {
+  0%, 40% { opacity: 1; }
+  100%    { opacity: 0.35; box-shadow: 0 0 2px 0 currentColor; }
+}
